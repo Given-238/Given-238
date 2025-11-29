@@ -1,9 +1,8 @@
 ## Hi, I'm Given👋
 
-Hi, 
-Aspiring Software Developer | Computer Science Student (2025) | Passionate About Building Useful Tools
+Aspiring Software Developer | Passionate About Building Useful Tools
 
-I'm currently upgrading my matric with the goal of studying Computer Science, and I'm building real projects to sharpen my skills and prepare for university and bursary applications such as BBD’s Bursary & Beyond Programme.
+I'm currently building real projects to sharpen my skills and prepare for university and bursary applications such as BBD’s Bursary & Beyond Programme.
 
 I enjoy solving problems using code, building small applications, and learning new technologies step by step.
 
